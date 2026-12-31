@@ -1,0 +1,60 @@
+{"created_at":"2026-03-31T11:37:07Z","job_id":"J001","preferred_skills":["Django","PostgreSQL","HTML"],"required_skills":["CSS","React","Git"],"title":"DevOps Associate (01)"}
+{"created_at":"2026-02-05T17:43:29Z","job_id":"J002","preferred_skills":["TypeScript"],"required_skills":["Django","Node.js"],"title":"DevOps Associate (02)"}
+{"created_at":"2026-06-13T14:32:34Z","job_id":"J003","preferred_skills":["Java","Python","Git"],"required_skills":["Pandas","python ","AWS","PYTHON"],"title":"Frontend Developer (03)"}
+{"created_at":"2026-03-14T11:14:28Z","job_id":"J004","preferred_skills":["Pandas"],"required_skills":["React","PYTHON","JavaScript","Python"],"title":"DevOps Associate (04)"}
+{"created_at":"2026-01-02T06:48:56Z","job_id":"J005","preferred_skills":["NumPy","Git","CSS"],"required_skills":["TypeScript","Pandas"],"title":"Junior Python Developer (05)"}
+{"created_at":"2026-06-07T21:35:14Z","job_id":"J006","preferred_skills":["PostgreSQL","FastAPI","python "],"required_skills":["HTML","scikit-learn","Python","AWS"],"title":"Software Engineer (06)"}
+{"created_at":"2026-02-16T18:59:46Z","job_id":"J007","preferred_skills":["TypeScript"],"required_skills":["NumPy","scikit-learn","Node.js","Java"],"title":"Frontend Developer (07)"}
+{"created_at":"2026-01-16T08:15:22Z","job_id":"J008","preferred_skills":["Django","SQL"],"required_skills":["TypeScript","AWS"],"title":"AI Engineer (08)"}
+{"created_at":"2026-05-13T19:51:54Z","job_id":"J009","preferred_skills":["React"],"required_skills":["Machine Learning","Docker","CSS"],"title":"Data Analyst (09)"}
+{"created_at":"2026-03-15T05:44:15Z","job_id":"J010","preferred_skills":["scikit-learn"],"required_skills":["Pandas","python "],"title":"AI Engineer (10)"}
+{"created_at":"2026-05-06T05:29:08Z","job_id":"J011","preferred_skills":["React","JavaScript","CSS"],"required_skills":["Git","python ","Pandas","Python"],"title":"AI Engineer (11)"}
+{"created_at":"2026-06-25T00:14:11Z","job_id":"J012","preferred_skills":["SQL"],"required_skills":["CSS","Java","AWS"],"title":"Machine Learning Engineer (12)"}
+{"created_at":"2026-04-20T10:08:46Z","job_id":"J013","preferred_skills":["FastAPI"],"required_skills":["CSS","Git","SQL","python "],"title":"Software Engineer (13)"}
+{"created_at":"2026-06-30T08:52:15Z","job_id":"J014","preferred_skills":["React"],"required_skills":["python ","Node.js","FastAPI","Python"],"title":"AI Engineer (14)"}
+{"created_at":"2026-03-06T09:58:23Z","job_id":"J015","preferred_skills":["SQL","Pandas","Docker"],"required_skills":["PostgreSQL","Node.js"],"title":"Software Engineer (15)"}
+{"created_at":"2026-02-15T01:52:10Z","job_id":"J016","preferred_skills":["scikit-learn","python ","Node.js"],"required_skills":["JavaScript","PYTHON","AWS"],"title":"AI Engineer (16)"}
+{"created_at":"2026-05-04T03:13:37Z","job_id":"J017","preferred_skills":["NumPy","scikit-learn","Django"],"required_skills":["FastAPI","TypeScript"],"title":"Junior Python Developer (17)"}
+{"created_at":"2026-02-06T01:36:03Z","job_id":"J018","preferred_skills":["Pandas","scikit-learn"],"required_skills":["Docker","Git","React"],"title":"AI Engineer (18)"}
+{"created_at":"2026-02-22T00:50:24Z","job_id":"J019","preferred_skills":["FastAPI","SQL","Java"],"required_skills":["CSS","NumPy","Machine Learning","PYTHON"],"title":"Backend Engineer (19)"}
+{"created_at":"2026-03-12T00:59:05Z","job_id":"J020","preferred_skills":["scikit-learn"],"required_skills":["Machine Learning","Pandas"],"title":"Full Stack Developer (20)"}
+{"created_at":"2026-01-20T20:25:58Z","job_id":"J021","preferred_skills":["AWS","scikit-learn"],"required_skills":["PYTHON","Python"],"title":"Data Analyst (21)"}
+{"created_at":"2026-04-10T12:08:50Z","job_id":"J022","preferred_skills":["AWS","TypeScript"],"required_skills":["PYTHON","Node.js"],"title":"Software Engineer (22)"}
+{"created_at":"2026-04-27T03:05:09Z","job_id":"J023","preferred_skills":["Pandas","Node.js"],"required_skills":["Java","Python","PYTHON"],"title":"API Developer (23)"}
+{"created_at":"2026-06-25T18:34:22Z","job_id":"J024","preferred_skills":["Git","Java"],"required_skills":["Machine Learning","Python","PostgreSQL"],"title":"Software Engineer (24)"}
+{"created_at":"2026-01-27T23:02:29Z","job_id":"J025","preferred_skills":["Machine Learning"],"required_skills":["CSS","AWS"],"title":"Frontend Developer (25)"}
+{"created_at":"2026-03-26T09:44:17Z","job_id":"J026","preferred_skills":["PYTHON"],"required_skills":["PostgreSQL","SQL","Git"],"title":"Frontend Developer (26)"}
+{"created_at":"2026-02-17T21:11:34Z","job_id":"J027","preferred_skills":["Machine Learning"],"required_skills":["scikit-learn","PostgreSQL","Git"],"title":"Data Analyst (27)"}
+{"created_at":"2026-01-02T07:32:17Z","job_id":"J028","preferred_skills":["Java","JavaScript"],"required_skills":["Pandas","Git","TypeScript","NodeJS"],"title":"Data Analyst (28)"}
+{"created_at":"2026-06-08T08:23:28Z","job_id":"J029","preferred_skills":["AWS","Django"],"required_skills":["FastAPI","TypeScript","Machine Learning"],"title":"AI Engineer (29)"}
+{"created_at":"2026-03-19T07:55:51Z","job_id":"J030","preferred_skills":["React","CSS","scikit-learn"],"required_skills":["TypeScript","JavaScript","PostgreSQL","FastAPI"],"title":"Frontend Developer (30)"}
+{"created_at":"2026-06-08T13:08:24Z","job_id":"J031","preferred_skills":["React","Django","scikit-learn"],"required_skills":["PostgreSQL","Pandas","Git"],"title":"Data Analyst (31)"}
+{"created_at":"2026-02-04T22:31:17Z","job_id":"J032","preferred_skills":["NumPy"],"required_skills":["Django","Java","CSS"],"title":"Software Engineer (32)"}
+{"created_at":"2026-05-11T16:18:11Z","job_id":"J033","preferred_skills":["Django","Java"],"required_skills":["HTML","Python","Docker","NodeJS"],"title":"AI Engineer (33)"}
+{"created_at":"2026-05-19T21:14:35Z","job_id":"J034","preferred_skills":["FastAPI"],"required_skills":["JavaScript","Pandas","PostgreSQL"],"title":"Frontend Developer (34)"}
+{"created_at":"2026-04-16T13:34:13Z","job_id":"J035","preferred_skills":["CSS","Git","TypeScript"],"required_skills":["Machine Learning","PYTHON","Docker"],"title":"AI Engineer (35)"}
+{"created_at":"2026-02-02T07:11:36Z","job_id":"J036","preferred_skills":["PYTHON","Java","React"],"required_skills":["Django","HTML"],"title":"Full Stack Developer (36)"}
+{"created_at":"2026-01-03T01:09:22Z","job_id":"J037","preferred_skills":["scikit-learn","Django","Docker"],"required_skills":["TypeScript","python ","CSS","Pandas"],"title":"Backend Engineer (37)"}
+{"created_at":"2026-03-14T15:31:24Z","job_id":"J038","preferred_skills":["CSS","TypeScript","PostgreSQL"],"required_skills":["SQL","React"],"title":"DevOps Associate (38)"}
+{"created_at":"2026-04-04T17:52:34Z","job_id":"J039","preferred_skills":["HTML","JavaScript","Django"],"required_skills":["Docker","NumPy","CSS"],"title":"Junior Python Developer (39)"}
+{"created_at":"2026-03-09T15:19:45Z","job_id":"J040","preferred_skills":["Java"],"required_skills":["PostgreSQL","scikit-learn"],"title":"Frontend Developer (40)"}
+{"created_at":"2026-03-27T02:00:04Z","job_id":"J041","preferred_skills":["CSS","scikit-learn","NumPy"],"required_skills":["FastAPI","Docker","NodeJS"],"title":"Backend Engineer (41)"}
+{"created_at":"2026-06-14T21:27:56Z","job_id":"J042","preferred_skills":["JavaScript"],"required_skills":["Docker","FastAPI","PYTHON","PostgreSQL"],"title":"Junior Python Developer (42)"}
+{"created_at":"2026-02-03T21:00:39Z","job_id":"J043","preferred_skills":["SQL"],"required_skills":["Pandas","Java","NumPy"],"title":"Software Engineer (43)"}
+{"created_at":"2026-02-06T04:37:33Z","job_id":"J044","preferred_skills":["SQL","Git"],"required_skills":["Node.js","FastAPI","HTML","scikit-learn"],"title":"Frontend Developer (44)"}
+{"created_at":"2026-01-01T20:44:19Z","job_id":"J045","preferred_skills":["React","HTML","AWS"],"required_skills":["NumPy","scikit-learn","Machine Learning","Python"],"title":"AI Engineer (45)"}
+{"created_at":"2026-03-13T00:43:08Z","job_id":"J046","preferred_skills":["NumPy"],"required_skills":["NodeJS","SQL","PYTHON","CSS"],"title":"Frontend Developer (46)"}
+{"created_at":"2026-04-26T22:05:08Z","job_id":"J047","preferred_skills":["CSS","TypeScript"],"required_skills":["NodeJS","Docker","Java"],"title":"Full Stack Developer (47)"}
+{"created_at":"2026-06-14T04:23:54Z","job_id":"J048","preferred_skills":["Django"],"required_skills":["TypeScript","Machine Learning","CSS"],"title":"Full Stack Developer (48)"}
+{"created_at":"2026-01-23T21:16:30Z","job_id":"J049","preferred_skills":["FastAPI","PYTHON","JavaScript"],"required_skills":["TypeScript","Node.js","NumPy"],"title":"Full Stack Developer (49)"}
+{"created_at":"2026-04-10T04:36:59Z","job_id":"J050","preferred_skills":["scikit-learn"],"required_skills":["PostgreSQL","Java"],"title":"Frontend Developer (50)"}
+{"created_at":"2026-05-04T09:39:08Z","job_id":"J051","preferred_skills":["Docker","Git","NodeJS"],"required_skills":["scikit-learn","TypeScript","JavaScript"],"title":"DevOps Associate (51)"}
+{"created_at":"2026-06-13T11:56:07Z","job_id":"J052","preferred_skills":["JavaScript","NodeJS"],"required_skills":["Pandas","Node.js","HTML","Git"],"title":"Full Stack Developer (52)"}
+{"created_at":"2026-02-07T21:21:52Z","job_id":"J053","preferred_skills":["HTML"],"required_skills":["TypeScript","python ","Django"],"title":"Frontend Developer (53)"}
+{"created_at":"2026-05-18T21:30:11Z","job_id":"J054","preferred_skills":["scikit-learn","Git"],"required_skills":["HTML","AWS","Pandas"],"title":"AI Engineer (54)"}
+{"created_at":"2026-02-23T08:54:26Z","job_id":"J055","preferred_skills":["Python","PostgreSQL","Django"],"required_skills":["Git","Node.js","PYTHON"],"title":"Junior Python Developer (55)"}
+{"created_at":"2026-05-25T04:23:09Z","job_id":"J056","preferred_skills":["Git"],"required_skills":["HTML","PostgreSQL"],"title":"API Developer (56)"}
+{"created_at":"2026-06-09T17:38:41Z","job_id":"J057","preferred_skills":["JavaScript","PostgreSQL","Machine Learning"],"required_skills":["HTML","AWS","Java"],"title":"Software Engineer (57)"}
+{"created_at":"2026-05-23T21:57:21Z","job_id":"J058","preferred_skills":["scikit-learn"],"required_skills":["Docker","HTML"],"title":"Backend Engineer (58)"}
+{"created_at":"2026-06-18T00:32:45Z","job_id":"J059","preferred_skills":["Git","Java"],"required_skills":["React","PostgreSQL","python ","Docker"],"title":"DevOps Associate (59)"}
+{"created_at":"2026-04-30T15:28:21Z","job_id":"J060","preferred_skills":["Pandas","scikit-learn","Git"],"required_skills":["React","NodeJS"],"title":"Frontend Developer (60)"}
